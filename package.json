@@ -24,10 +24,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/librarys.git"
+    "url": "https://github.com/Mosquetero90/math-utils.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/librarys/issues"
+    "url": "https://github.com/Mosquetero90/math-utils/issues"
   },
-  "homepage": "https://github.com/yourusername/librarys#readme"
+  "homepage": "https://github.com/Mosquetero90/math-utils#readme"
 }
