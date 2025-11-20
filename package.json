@@ -1,0 +1,33 @@
+{
+  "name": "@mosquetero/math-utils",
+  "version": "1.0.0",
+  "description": "A simple math utility library for addition, subtraction, multiplication, and division.",
+  "main": "src/index.js",
+  "type": "module",
+  "files": [
+    "src/index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node src/index.test.js"
+  },
+  "keywords": [
+    "math",
+    "addition",
+    "subtraction",
+    "multiplication",
+    "division",
+    "utility"
+  ],
+  "author": "Fredy Herrera",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/librarys.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/librarys/issues"
+  },
+  "homepage": "https://github.com/yourusername/librarys#readme"
+}
